@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Line from branch2
+=======
+Line from branch1
+>>>>>>> branch1
